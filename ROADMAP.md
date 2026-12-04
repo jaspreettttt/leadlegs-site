@@ -1,0 +1,9 @@
+# Roadmap
+
+Planned work for the site, roughly in order.
+
+1. Build log: short dated entries as the E36 work starts.
+2. Photos of the E36 once there is something worth showing.
+3. Team page, if and when the team wants one.
+4. Sponsor page with a simple package outline, once there is a build to sponsor.
+5. Race calendar, once we enter events.
