@@ -2,6 +2,13 @@
 
 All notable changes to the LeadLegs Motorsport website. Newest first.
 
+## 1.4.0 - 2026-12-25
+- New "build sheet" design: graphite hero with a title block, numbered markers on the car photo, and a stage plan with a progress meter.
+- Added photos of the E36 (plates censored, watermarked): front, rear and engine bay.
+- New as-received condition table, cross-referenced to the markers on the hero photo and to the build stages.
+- Contact page restyled to match, with the same content.
+- Social preview image is now the E36 photo.
+
 ## 1.3.0 - 2026-12-05
 - Redesigned in a catalog style: white page, dense tables, left-hand "On this page" index, system fonts and no web font downloads, so pages load fast.
 - Home page now has a project summary table and a numbered build-items table.
