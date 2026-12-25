@@ -215,3 +215,20 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .band .btn { flex: 1 1 100%; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .pin, .gallery img { transition: none; } }
+
+/* build page and home teaser */
+figcaption b { display: none; }
+.frame.spread { margin-top: 22px; background-color: var(--graphite-2); }
+.sub { margin-top: 36px; font: 700 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.sub + .gallery { margin-top: 16px; }
+.teaser { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(20px, 4vw, 48px); margin-top: 22px; align-items: start; }
+.teaser p { max-width: 32rem; }
+.teaser p + p { margin-top: 12px; color: var(--muted); }
+.teaser .meter { margin-top: 20px; }
+.btn svg + * { }
+.mini { list-style: none; background: var(--card); border: 1px solid var(--ink); }
+.mini li { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 13px 16px; border-top: 1px solid var(--rule); }
+.mini li:first-child { border-top: 0; box-shadow: inset 4px 0 0 var(--red); }
+.mini .id { font: 700 11px/1 var(--mono); letter-spacing: .1em; color: var(--red); }
+.mini b { color: var(--ink); }
+@media (max-width: 960px) { .teaser { grid-template-columns: 1fr; } }

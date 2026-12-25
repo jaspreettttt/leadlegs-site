@@ -2,6 +2,13 @@
 
 All notable changes to the LeadLegs Motorsport website. Newest first.
 
+## 1.5.0 - 2026-12-25
+- Split the site into pages: Home, Build and Contact.
+- Moved the as-received photos, condition table and stage plan to the new Build page. The home page now has a short build summary that links to it.
+- Removed "Fig." numbers from photo captions; the descriptions stay.
+- Photos retouched before upload: lifted shadows, balanced levels, light noise reduction, a little more colour and sharpening.
+- Navigation is now Build, Team and Contact us.
+
 ## 1.4.0 - 2026-12-25
 - New "build sheet" design: graphite hero with a title block, numbered markers on the car photo, and a stage plan with a progress meter.
 - Added photos of the E36 (plates censored, watermarked): front, rear and engine bay.
