@@ -193,7 +193,7 @@ footer a:hover { color: #fff; text-decoration: underline; }
 @media (max-width: 640px) {
   .top .wrap { height: 56px; }
   .brand img { width: 118px; height: 27px; }
-  .top nav a:not(.cta) { display: none; }
+  .top nav a:not(.cta):not(.crew) { display: none; }
   .titleblock { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: -24px; }
   .titleblock > div:nth-child(odd) { border-left: 0; }
   .titleblock > div:nth-child(n+3) { border-top: 1px solid var(--rule); }

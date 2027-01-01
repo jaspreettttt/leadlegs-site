@@ -2,6 +2,10 @@
 
 All notable changes to the LeadLegs Motorsport website. Newest first.
 
+## 1.6.0 - 2027-01-01
+- Added a Crew tab linking to the private crew area (email code login).
+- Added a README with links between the site and the project repositories.
+
 ## 1.5.0 - 2026-12-25
 - Split the site into pages: Home, Build and Contact.
 - Moved the as-received photos, condition table and stage plan to the new Build page. The home page now has a short build summary that links to it.
