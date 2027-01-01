@@ -2,6 +2,7 @@
 
 | Version | Date | Summary |
 |---|---|---|
+| 1.6.1 | 2027-01-01 | Footer copyright year now shows the current year |
 | 1.6.0 | 2027-01-01 | Added a Crew tab linking to the private crew area (email code login) |
 | 1.5.0 | 2026-12-25 | Split the site into pages: Home, Build and Contact |
 | 1.4.0 | 2026-12-25 | New "build sheet" design: graphite hero with a title block, numbered markers on the car photo, and a stage plan with a progress meter |

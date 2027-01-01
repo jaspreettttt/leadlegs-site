@@ -2,6 +2,9 @@
 
 All notable changes to the LeadLegs Motorsport website. Newest first.
 
+## 1.6.1 - 2027-01-01
+- Footer copyright year now shows the current year.
+
 ## 1.6.0 - 2027-01-01
 - Added a Crew tab linking to the private crew area (email code login).
 - Added a README with links between the site and the project repositories.

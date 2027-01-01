@@ -118,9 +118,10 @@
 </main>
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 LeadLegs Motorsport</span>
+    <span>&copy; <span data-year>2027</span> LeadLegs Motorsport</span>
     <nav aria-label="Footer"><a href="build.html">Build</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/leadlegsmotorsport" rel="noopener">Instagram</a><a href="#top">Back to top</a></nav>
   </div>
 </footer>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=Math.max(2027,new Date().getFullYear())})</script>
 </body>
 </html>
